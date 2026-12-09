@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#37003c" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#37003c" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Live scores, standings, brackets and the points table for a college sports meet." />
+    <title>Fieldday</title>
+    <link rel="manifest" href="/fieldday/manifest.webmanifest" />
+    <link rel="icon" href="/fieldday/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/fieldday/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=DM+Sans:opsz,wght@9..40,400..800&display=swap" />
+    <script>
+      try {
+        const get = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+        const t = get("fieldday:theme"), p = get("fieldday:palette");
+        // Dark unless this phone picked Light or "follow the phone".
+        if (t === "light") document.documentElement.dataset.theme = "light";
+        else if (t !== "system") document.documentElement.dataset.theme = "dark";
+        if (typeof p === "string" && /^[a-z]+$/.test(p)) document.documentElement.dataset.palette = p;
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="/fieldday/assets/index-Cfv2e5RL.js"></script>
+    <link rel="stylesheet" crossorigin href="/fieldday/assets/index-5tPMcWeS.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

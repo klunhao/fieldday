@@ -3,8 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#37003c" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#37003c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#37003c" />
+    <!-- Installed on an iPhone: draw under the status bar and the home bar, so the app fills the screen.
+         The header paints behind the status bar (app.css, safe-area-inset-top). -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Fieldday" />
     <meta name="description" content="Live scores, standings, brackets and the points table for a college sports meet." />
     <title>Fieldday</title>
     <link rel="manifest" href="/fieldday/manifest.webmanifest" />
@@ -23,8 +28,8 @@
         if (typeof p === "string" && /^[a-z]+$/.test(p)) document.documentElement.dataset.palette = p;
       } catch {}
     </script>
-    <script type="module" crossorigin src="/fieldday/assets/index-CLlYfvTd.js"></script>
-    <link rel="stylesheet" crossorigin href="/fieldday/assets/index-Dgp-v38F.css">
+    <script type="module" crossorigin src="/fieldday/assets/index-DHAS2jRh.js"></script>
+    <link rel="stylesheet" crossorigin href="/fieldday/assets/index-DEnMSQ-m.css">
   </head>
   <body>
     <div id="app"></div>
